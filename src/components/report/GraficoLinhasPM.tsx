@@ -1,7 +1,7 @@
 import { SERIE_PM_SP } from "@/data/indicadores";
-import fotoPm from "@/assets/policiais-militares-sp.jpg.asset.json";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { photoCredit } from "@/lib/photo-credit";
+const fotoPm = { url: "/media/policiais-militares-sp.jpg" };
 
 const W = 1200;
 const H = 520;

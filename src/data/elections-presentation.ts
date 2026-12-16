@@ -1,9 +1,9 @@
 import materia from "./materia.json";
-import lula from "@/assets/eleicoes/lula.jpeg.asset.json";
-import flavio from "@/assets/eleicoes/flavio-bolsonaro.jpg.asset.json";
-import haddad from "@/assets/eleicoes/fernando-haddad.jpg.asset.json";
-import tarcisio from "@/assets/eleicoes/tarcisio-freitas.jpg.asset.json";
 import type { ArticleRun } from "./report-presentation";
+const lula = { url: "/media/eleicoes/lula.jpeg" };
+const flavio = { url: "/media/eleicoes/flavio-bolsonaro.jpg" };
+const haddad = { url: "/media/eleicoes/fernando-haddad.jpg" };
+const tarcisio = { url: "/media/eleicoes/tarcisio-freitas.jpg" };
 
 export const ELECTION_INTRO = "A reportagem analisou as propostas de segurança pública dos candidatos que disputaram o segundo turno à Presidência da República, Lula e Flávio Bolsonaro, e dos dois principais candidatos ao governo de São Paulo, Fernando Haddad e Tarcísio de Freitas. A escolha dos candidatos paulistas considera que o estado foi cenário de casos de violência policial abordados nesta reportagem. A ausência de uma proposta significa que ela não foi localizada nos documentos consultados.";
 export const ASSISTANCE_AXIS = "Assistência às vítimas e familiares";

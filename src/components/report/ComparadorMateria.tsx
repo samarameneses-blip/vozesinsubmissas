@@ -6,10 +6,10 @@ import {
   ELECTION_AXES, ELECTION_INTRO, ELECTION_OFFICES,
   candidatesForOffice, electionProposalRuns, type ElectionOffice,
 } from "@/data/elections-presentation";
-import urna from "@/assets/eleicoes/urna-eleicoes.png.asset.json";
-import mao from "@/assets/eleicoes/urna-mao.png.asset.json";
 import urnaSemMao from "@/assets/eleicoes/urna-sem-mao.png";
 import { TextoMateria } from "./TextoMateria";
+const urna = { url: "/media/eleicoes/urna-eleicoes.png" };
+const mao = { url: "/media/eleicoes/urna-mao.png" };
 
 export function ComparadorMateria() {
   const [theme, setTheme] = useState(0);

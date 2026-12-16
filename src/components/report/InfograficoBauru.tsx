@@ -1,11 +1,11 @@
 import type { CSSProperties, ReactNode } from "react";
-import homem from "@/assets/infografico/silhueta-homem.png.asset.json";
-import mulher from "@/assets/infografico/silhueta-mulher.png.asset.json";
 import { DADOS_BAURU, INICIO_REGISTROS_BAURU, PERFIL_BAURU, PERCENTUAL_HOMENS_BAURU, PERCENTUAL_NEGRAS_BAURU, TOTAL_BAURU, TOTAL_NEGRAS_BAURU } from "@/data/indicadores";
 import { BAURU_PHOTOS, type InfographicPhoto } from "@/data/infografico-photos";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { photoCredit } from "@/lib/photo-credit";
 import { Columns } from "./ColunasMortes";
+const homem = { url: "/media/infografico/silhueta-homem.png" };
+const mulher = { url: "/media/infografico/silhueta-mulher.png" };
 
 type ScrollStyle = CSSProperties & { "--reveal": number };
 

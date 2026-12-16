@@ -1,8 +1,8 @@
-import mulheres from "@/assets/institucional/mulheres-violencia-institucional-v2.png.asset.json";
-import brasilia from "@/assets/institucional/instituicoes-brasilia.jpeg.asset.json";
-import punho from "@/assets/institucional/punho-mulheres.png.asset.json";
-import megafone from "@/assets/institucional/megafone-mulheres.png.asset.json";
 import { VIOLENCIA_INSTITUCIONAL } from "./indicadores";
+const mulheres = { url: "/media/institucional/mulheres-violencia-institucional-v2.png" };
+const brasilia = { url: "/media/institucional/instituicoes-brasilia.jpeg" };
+const punho = { url: "/media/institucional/punho-mulheres.png" };
+const megafone = { url: "/media/institucional/megafone-mulheres.png" };
 
 /** Presentation-only data: never modify the imported article to compose these scenes. */
 export const INSTITUCIONAL_MEDIA = {

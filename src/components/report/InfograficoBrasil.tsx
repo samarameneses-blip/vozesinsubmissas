@@ -1,9 +1,4 @@
 import type { CSSProperties, ReactNode } from "react";
-import homem from "@/assets/infografico/silhueta-homem.png.asset.json";
-import respingo1 from "@/assets/infografico/respingo-1.png.asset.json";
-import respingo2 from "@/assets/infografico/respingo-2.png.asset.json";
-import respingo3 from "@/assets/infografico/respingo-3.png.asset.json";
-import respingo4 from "@/assets/infografico/respingo-4.png.asset.json";
 import { BRASIL_PHOTOS } from "@/data/infografico-photos";
 import {
   BRANCOS_MDIP,
@@ -15,6 +10,11 @@ import {
 } from "@/data/indicadores";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 import { photoCredit } from "@/lib/photo-credit";
+const homem = { url: "/media/infografico/silhueta-homem.png" };
+const respingo1 = { url: "/media/infografico/respingo-1.png" };
+const respingo2 = { url: "/media/infografico/respingo-2.png" };
+const respingo3 = { url: "/media/infografico/respingo-3.png" };
+const respingo4 = { url: "/media/infografico/respingo-4.png" };
 
 type ScrollStyle = CSSProperties & { "--reveal": number };
 

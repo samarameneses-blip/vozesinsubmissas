@@ -1,4 +1,4 @@
-import fundo from "@/assets/teatro-arena-parque.png.asset.json";
+const fundo = { url: "/media/teatro-arena-parque.png" };
 
 /** Linha do tempo fornecida pela autora; textos exibidos exatamente como enviados. */
 export const BUSCA_JUSTICA = {

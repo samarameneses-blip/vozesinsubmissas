@@ -1,6 +1,6 @@
-import abordagem from "@/assets/infografico/abordagem-policial-rovena-rosa.png.asset.json";
-import cameraCorporal from "@/assets/infografico/camera-corporal-paulo-pinto.jpg.asset.json";
-import policiaisRj from "@/assets/infografico/policiais-rj-midia-ninja.webp.asset.json";
+const abordagem = { url: "/media/infografico/abordagem-policial-rovena-rosa.png" };
+const cameraCorporal = { url: "/media/infografico/camera-corporal-paulo-pinto.jpg" };
+const policiaisRj = { url: "/media/infografico/policiais-rj-midia-ninja.webp" };
 
 export type InfographicPhoto = {
   src: string;

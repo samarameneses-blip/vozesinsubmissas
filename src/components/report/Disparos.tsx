@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import bala from "@/assets/infografico/bala-dourada.png.asset.json";
 import { DISPAROS, TOTAL_DISPAROS, progressoDisparos } from "@/data/indicadores";
+const bala = { url: "/media/infografico/bala-dourada.png" };
 
 export function Disparos() {
   const section = useRef<HTMLElement>(null);

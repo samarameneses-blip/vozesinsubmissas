@@ -1,7 +1,7 @@
-import discurso from "@/assets/vozes-premio-oab-discurso.mp4.asset.json";
-import discursoCapa from "@/assets/vozes-premio-video-discurso.jpg.asset.json";
-import homenagem from "@/assets/vozes-premio-oab-mesa-de-honra.mp4.asset.json";
-import homenagemCapa from "@/assets/vozes-premio-video-homenagem.jpg.asset.json";
+const discurso = { url: "/media/vozes-premio-oab-discurso.mp4" };
+const discursoCapa = { url: "/media/vozes-premio-video-discurso.jpg" };
+const homenagem = { url: "/media/vozes-premio-oab-mesa-de-honra.mp4" };
+const homenagemCapa = { url: "/media/vozes-premio-video-homenagem.jpg" };
 
 export type ReportVideo = { src: string; poster: string; label: string; caption: string; note?: string; credit: string };
 

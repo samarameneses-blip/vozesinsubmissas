@@ -1,13 +1,13 @@
-import nilceiaAto from "@/assets/nilceia-ato-letalidade.jpg.asset.json";
-import mariaFotos from "@/assets/maria-fotografias-filho.jpg.asset.json";
-import nilceiaVozes from "@/assets/nilceia-vozes-bauru.jpg.asset.json";
-import redeMaes from "@/assets/vozes-rede-maes.jpeg.asset.json";
-import mobilizacao from "@/assets/vozes-mobilizacao-v2.jpg.asset.json";
-import mariaOab from "@/assets/maria-campanha-oab.jpeg.asset.json";
-import cristiane from "@/assets/cristiane-mae-ana-clara.png.asset.json";
-import mariaVozes from "@/assets/maria-vozes-mobilizacao.jpg.asset.json";
-import premioTrofeu from "@/assets/vozes-premio-oab-trofeu.jpg.asset.json";
-import ipeMemoria from "@/assets/ipe-memoria-filhos.jpg.asset.json";
+const nilceiaAto = { url: "/media/nilceia-ato-letalidade.jpg" };
+const mariaFotos = { url: "/media/maria-fotografias-filho.jpg" };
+const nilceiaVozes = { url: "/media/nilceia-vozes-bauru.jpg" };
+const redeMaes = { url: "/media/vozes-rede-maes.jpeg" };
+const mobilizacao = { url: "/media/vozes-mobilizacao-v2.jpg" };
+const mariaOab = { url: "/media/maria-campanha-oab.jpeg" };
+const cristiane = { url: "/media/cristiane-mae-ana-clara.png" };
+const mariaVozes = { url: "/media/maria-vozes-mobilizacao.jpg" };
+const premioTrofeu = { url: "/media/vozes-premio-oab-trofeu.jpg" };
+const ipeMemoria = { url: "/media/ipe-memoria-filhos.jpg" };
 
 export type ReportPhoto = {
   afterParagraph: number;

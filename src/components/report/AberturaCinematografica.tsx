@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
-import fotoAto from "@/assets/vozes-matheus-faustino.png.asset.json";
-import silhuetas from "@/assets/mulheres-silhuetas.png.asset.json";
 import { photoCredit } from "@/lib/photo-credit";
+const fotoAto = { url: "/media/vozes-matheus-faustino.png" };
+const silhuetas = { url: "/media/mulheres-silhuetas.png" };
 
 type Momento = {
   small?: string;

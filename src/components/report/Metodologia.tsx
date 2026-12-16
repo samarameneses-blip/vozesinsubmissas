@@ -1,8 +1,8 @@
-import linkedinIcon from "@/assets/linkedin-circular-azul.png.asset.json";
-import retratoSamara from "@/assets/retrato-samara-meneses.jpg.asset.json";
-import retratoLiliane from "@/assets/retrato-liliane-ito.jpg.asset.json";
 import materia from "@/data/materia.json";
 import { TextoMateria } from "./TextoMateria";
+const linkedinIcon = { url: "/media/linkedin-circular-azul.png" };
+const retratoSamara = { url: "/media/retrato-samara-meneses.jpg" };
+const retratoLiliane = { url: "/media/retrato-liliane-ito.jpg" };
 
 const AUTORA_BIO =
   "Samara Meneses foi criada na periferia da Zona Leste de São Paulo e tem interesse por temas relacionados à justiça social e às questões de gênero. Foi estagiária de jornalismo na Abraji (Associação Brasileira de Jornalismo Investigativo) entre 2024 e 2026. Participou da terceira edição do #Colabora com Inclusão e Diversidade 2026, promovida pelo #Colabora — Jornalismo Sustentável, na qual publicou sua primeira reportagem para o veículo, sobre o movimento Vozes das Periferias, de Bauru.";
